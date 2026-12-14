@@ -1,35 +1,139 @@
 # ÉLORA — Premium Fashion Store
 
-A responsive premium fashion storefront built with React 19, Vite, JavaScript, React Router, Context API and standard CSS. The visual direction is quiet luxury with editorial typography, warm neutrals and considered product photography.
+**A considered approach to everyday elegance.**
 
-## Included in this starter release
-- Editorial home page, responsive navigation and footer
-- Shop with category, price and stock filters plus sorting and search
-- 24 structured mock products and product detail pages
-- Product gallery, size/colour selection and stock-aware quantity controls
-- Persistent shopping bag and wishlist using LocalStorage
-- Cart subtotal and complimentary-shipping threshold calculation
-- Collections and brand story pages
-- Responsive mobile layouts and toast feedback
+ÉLORA is a responsive premium fashion e-commerce storefront inspired by quiet luxury, timeless silhouettes, and editorial design.
 
-## Run locally
-1. Install Node.js 20 or newer.
-2. Open this folder in VS Code.
-3. Run `npm install`.
-4. Run `npm run dev` and open the local URL shown by Vite.
-5. Run `npm run build` to create a production build.
+Built with React 19 and Vite, the project focuses on creating a refined shopping experience through clean architecture, reusable components, and thoughtful UI interactions.
 
-## Demo limitations
-This is a front-end portfolio demo. Checkout, real payment processing, secure authentication, account management, order history and backend inventory are not included in this first implementation phase. Product photography is loaded from Unsplash and requires an internet connection. Newsletter submission is a local UI demonstration only.
+**Live Demo:** https://00mohammad.github.io/ELORA/
 
-## Project structure
+**GitHub Repository:** https://github.com/00mohammad/ELORA
+
+## Preview
+
+A minimalist fashion storefront featuring warm neutral tones, elegant typography, and editorial product presentation.
+
+## Features
+
+- **Responsive Design** — Optimized for desktop, tablet, and mobile.
+- **Editorial Homepage** — Premium visual presentation and curated collections.
+- **Product Catalog** — 24 structured mock products.
+- **Advanced Filtering** — Category, price, stock, search, and sorting.
+- **Product Details** — Image gallery, size and color selection, and quantity controls.
+- **Shopping Bag** — Persistent cart with LocalStorage.
+- **Wishlist** — Save favorite products across sessions.
+- **Shopping Experience** — Cart subtotal and free-shipping threshold calculation.
+- **Collections & About** — Dedicated brand and collection pages.
+- **Toast Notifications** — Feedback for user interactions.
+
+## Tech Stack
+
+| Technology | Purpose |
+|---|---|
+| React 19 | UI development |
+| Vite | Development and build tooling |
+| JavaScript | Application logic |
+| React Router | Client-side routing |
+| Context API | Global state management |
+| LocalStorage | Persistent cart and wishlist |
+| CSS | Styling and responsive layouts |
+
+## Getting Started
+
+### Prerequisites
+
+- Node.js 20 or newer
+- npm
+
+### Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/00mohammad/ELORA.git
 ```
+
+Navigate to the project directory:
+
+```bash
+cd ELORA
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+Build for production:
+
+```bash
+npm run build
+```
+
+## Project Structure
+
+```text
 src/
-  components/  Shared header, footer, product card and toast
-  context/     Cart and wishlist state with LocalStorage
-  data/        Structured mock product catalog
-  pages/       Home, shop, product, cart, wishlist, collections, about
-  App.jsx      Routes and application shell
-  main.jsx     React entry point
-  styles.css   Design system and responsive styles
+├── components/
+│   ├── Layout.jsx
+│   └── ProductCard.jsx
+├── context/
+│   └── StoreContext.jsx
+├── data/
+│   └── products.js
+├── pages/
+│   └── Pages.jsx
+├── App.jsx
+├── main.jsx
+└── styles.css
+
+index.html
+vite.config.js
+package.json
 ```
+
+## Demo Limitations
+
+ÉLORA is currently a front-end portfolio project.
+
+The following features are not included:
+
+- Real payment processing
+- Backend integration
+- Secure authentication
+- Account management
+- Order history
+- Live inventory management
+
+Product photography is loaded from Unsplash and requires an internet connection. Newsletter submission is currently a local UI demonstration.
+
+## Design Direction
+
+**Visual Identity:** Quiet Luxury / Editorial
+
+- Warm neutral color palette
+- Minimal layouts
+- Elegant editorial typography
+- Timeless product presentation
+- Responsive user experience
+
+## Author
+
+**Mohammad Honarmand**
+
+Front-End Developer | UI/UX Enthusiast
+
+- GitHub: https://github.com/00mohammad
+- Instagram: https://www.instagram.com/honarmand.dev/
+
+---
+
+*ÉLORA — The Art of Everyday Elegance.*
