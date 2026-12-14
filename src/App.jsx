@@ -1,4 +1,4 @@
-import { BrowserRouter, Routes, Route } from "react-router-dom";
+import { HashRouter, Routes, Route } from "react-router-dom";
 import { StoreProvider } from "./context/StoreContext";
 import { Header, Footer, Toast } from "./components/Layout";
 import {
@@ -12,6 +12,7 @@ import {
   NotFound,
 } from "./pages/Pages";
 import "./styles.css";
+
 function Shell() {
   return (
     <>
@@ -31,12 +32,13 @@ function Shell() {
     </>
   );
 }
+
 export default function App() {
   return (
     <StoreProvider>
-      <BrowserRouter>
+      <HashRouter>
         <Shell />
-      </BrowserRouter>
+      </HashRouter>
     </StoreProvider>
   );
 }
