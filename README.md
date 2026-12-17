@@ -12,9 +12,9 @@ Built with React 19 and Vite, the project focuses on creating a refined shopping
 
 ## Preview
 
-<img src="docs/preview-desktop.png" alt="ÉLORA desktop preview" width="100%" />
+<img src="./docs/preview-desktop.png.png" alt="ÉLORA desktop preview" width="100%" />
 
-<img src="docs/preview-mobile.png" alt="ÉLORA mobile preview" width="260" />
+<img src="./docs/preview-mobile.png.png" alt="ÉLORA mobile preview" width="260" />
 
 ## Features
 
