@@ -12,7 +12,9 @@ Built with React 19 and Vite, the project focuses on creating a refined shopping
 
 ## Preview
 
-A minimalist fashion storefront featuring warm neutral tones, elegant typography, and editorial product presentation.
+<img src="docs/preview-desktop.png" alt="ÉLORA desktop preview" width="100%" />
+
+<img src="docs/preview-mobile.png" alt="ÉLORA mobile preview" width="260" />
 
 ## Features
 
@@ -48,27 +50,10 @@ A minimalist fashion storefront featuring warm neutral tones, elegant typography
 
 ### Installation
 
-Clone the repository:
-
 ```bash
 git clone https://github.com/00mohammad/ELORA.git
-```
-
-Navigate to the project directory:
-
-```bash
 cd ELORA
-```
-
-Install dependencies:
-
-```bash
 npm install
-```
-
-Start the development server:
-
-```bash
 npm run dev
 ```
 
@@ -78,9 +63,18 @@ Build for production:
 npm run build
 ```
 
+Preview the production build locally:
+
+```bash
+npm run preview
+```
+
 ## Project Structure
 
 ```text
+public/
+└── images/          # Bundled product and hero photography
+
 src/
 ├── components/
 │   ├── Layout.jsx
@@ -95,25 +89,39 @@ src/
 ├── main.jsx
 └── styles.css
 
+docs/                # README screenshots
 index.html
 vite.config.js
 package.json
 ```
 
+## Deployment
+
+The demo is hosted on GitHub Pages under the `/ELORA/` sub-path, so `vite.config.js` sets:
+
+```js
+export default defineConfig({
+  base: "/ELORA/",
+  plugins: [react()],
+});
+```
+
+All local assets are referenced with `import.meta.env.BASE_URL` so they resolve correctly both in development and in production.
+
+## Challenges & Learnings
+
+- **Asset paths on GitHub Pages** — Images loaded from absolute paths or external hosts failed on some devices. Bundling the photography inside `public/images` and building URLs with `import.meta.env.BASE_URL` made the demo reliable on every network, including mobile.
+- **State persistence** — Cart and wishlist are managed with the Context API and synced to LocalStorage so they survive page reloads.
+
 ## Demo Limitations
 
-ÉLORA is currently a front-end portfolio project.
+ÉLORA is a complete front-end storefront built as a portfolio project. Everything runs in the browser, so the following are intentionally out of scope:
 
-The following features are not included:
+- Real payment gateway integration
+- Backend and database (products are static mock data)
+- Server-side authentication
 
-- Real payment processing
-- Backend integration
-- Secure authentication
-- Account management
-- Order history
-- Live inventory management
-
-Product photography is loaded from Unsplash and requires an internet connection. Newsletter submission is currently a local UI demonstration.
+Product photography is sourced from Unsplash and bundled with the project. Newsletter submission is a local UI demonstration.
 
 ## Design Direction
 
