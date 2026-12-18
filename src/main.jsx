@@ -1,3 +1,5 @@
+import "@fontsource-variable/dm-sans";
+import "@fontsource-variable/playfair-display";
 import React from "react";
 import { createRoot } from "react-dom/client";
 import App from "./App.jsx";

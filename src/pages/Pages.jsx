@@ -21,7 +21,7 @@ export function Home() {
   return (
     <>
       <section className="hero">
-        <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=2200&q=90" />
+        <img fetchpriority="high" src={`${import.meta.env.BASE_URL}images/photo-1539109136881-3be0616acf4b.webp`} />
         <div className="hero-shade" />
         <div className="hero-copy">
           <span className="eyebrow light">THE NEW SEASON — 2026</span>
@@ -75,7 +75,7 @@ export function Home() {
         </div>
       </section>
       <section className="campaign">
-        <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=2000&q=90" />
+        <img src={`${import.meta.env.BASE_URL}images/photo-1483985988355-763728e1935b.webp`} />
         <div>
           <span className="eyebrow light">THE ESSENTIALS COLLECTION</span>
           <h2>
@@ -559,7 +559,7 @@ export function Collections() {
             key={name}
           >
             <img
-              src={`https://images.unsplash.com/${img}?auto=format&fit=crop&w=1200&q=85`}
+              src={`${import.meta.env.BASE_URL}images/${img}.webp`}
             />
             <div>
               <span>0{i + 1} / COLLECTION</span>
@@ -588,7 +588,7 @@ export function About() {
       </div>
       <img
         className="about-image"
-        src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=2000&q=90"
+        src={`${import.meta.env.BASE_URL}images/photo-1490481651871-ab68de25d43d.webp`}
       />
       <div className="about-copy">
         <h2>

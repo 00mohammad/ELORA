@@ -1,5 +1,5 @@
 const photo = (id, w = 900) =>
-  `${import.meta.env.BASE_URL}images/${id}.jpg`;
+  `${import.meta.env.BASE_URL}images/${id}.webp`;
 const catalog = [
   [
     "01",
@@ -189,7 +189,7 @@ const catalog = [
     "Outerwear",
     385,
     0,
-    "photo-1548624149-f7b2a6e2c9a5",
+    "photo-1551028719-00167b16eac5",
     ["S", "M", "L"],
     ["Camel", "Grey"],
     5,
@@ -241,7 +241,7 @@ const catalog = [
     "Accessories",
     78,
     0,
-    "photo-1624222247344-550fb8d2c7f8",
+    "photo-1566174053879-31528523f8ae",
     ["S", "M", "L"],
     ["Black", "Tan"],
     30,

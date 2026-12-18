@@ -1,5 +1,5 @@
 :root {
-  font-family: "DM Sans", sans-serif;
+  font-family: "DM Sans Variable", sans-serif;
   color: #22211f;
   background: #f7f5f0;
   font-synthesis: none;
@@ -61,13 +61,13 @@ img {
   border-bottom: 1px solid #e9e6df;
 }
 .wordmark {
-  font-family: "Playfair Display", serif;
+  font-family: "Playfair Display Variable", serif;
   font-size: 30px;
   letter-spacing: 5px;
   font-weight: 500;
 }
 .wordmark span {
-  font: 9px "DM Sans";
+  font: 9px "DM Sans Variable";
   vertical-align: top;
   letter-spacing: 0;
   margin-left: 3px;
@@ -173,7 +173,7 @@ img {
 .page-title h1,
 .not-found h1 {
   font:
-    clamp(60px, 8vw, 108px)/0.98 "Playfair Display",
+    clamp(60px, 8vw, 108px)/0.98 "Playfair Display Variable",
     serif;
   font-weight: 400;
   margin: 26px 0;
@@ -241,7 +241,7 @@ img {
 .campaign h2,
 .about-copy h2 {
   font:
-    clamp(40px, 5vw, 66px)/1.08 "Playfair Display",
+    clamp(40px, 5vw, 66px)/1.08 "Playfair Display Variable",
     serif;
   font-weight: 400;
   margin: 22px 0;
@@ -383,7 +383,7 @@ img {
 }
 .quote p {
   font:
-    clamp(30px, 4vw, 52px)/1.35 "Playfair Display",
+    clamp(30px, 4vw, 52px)/1.35 "Playfair Display Variable",
     serif;
 }
 .quote-credit {
@@ -575,7 +575,7 @@ img {
 }
 .empty-state h2 {
   font:
-    36px "Playfair Display",
+    36px "Playfair Display Variable",
     serif;
   font-weight: 400;
 }
@@ -628,7 +628,7 @@ img {
 }
 .detail-info h1 {
   font:
-    50px "Playfair Display",
+    50px "Playfair Display Variable",
     serif;
   font-weight: 400;
   margin: 17px 0;
@@ -762,7 +762,7 @@ img {
 }
 .cart-item-info > a {
   font:
-    21px "Playfair Display",
+    21px "Playfair Display Variable",
     serif;
 }
 .cart-item-info small {
@@ -873,7 +873,7 @@ img {
 }
 .collection-tile h2 {
   font:
-    34px "Playfair Display",
+    34px "Playfair Display Variable",
     serif;
   margin: 10px 0;
 }
@@ -982,7 +982,7 @@ img {
     display: flex;
     justify-content: space-between;
     font:
-      22px "Playfair Display",
+      22px "Playfair Display Variable",
       serif;
   }
   .wordmark {
